@@ -1,0 +1,7 @@
+numpy>=2,<3
+pandas>=2.2,<3
+scikit-learn>=1.6,<1.9
+plotly>=6,<7
+streamlit>=1.57,<2
+joblib
+threadpoolctl
